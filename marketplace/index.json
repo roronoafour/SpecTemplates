@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "templates": [
+    {
+      "id": "zhi-specs",
+      "type": "spec",
+      "name": "ZHI Specs Template",
+      "description": "A customizable full-stack spec template for teams that want concise frontend, backend, shared, and thinking guides",
+      "path": "specs/zhi-specs",
+      "tags": ["spec", "template", "fullstack", "typescript", "customizable"]
+    }
+  ]
+}
